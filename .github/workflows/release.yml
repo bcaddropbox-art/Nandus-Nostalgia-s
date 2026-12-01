@@ -1,0 +1,28 @@
+name: Publish Nandu's Nostalgia release
+on:
+  push:
+    branches: ['claude/release-*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join installer and check it
+        run: |
+          cd release
+          ver=$(ls *.sha256 | sed -E 's/Nandus-Nostalgia-Setup-(.*)\.exe\.sha256/\1/')
+          cat Nandus-Nostalgia-Setup-$ver.exe.part* > Nandus-Nostalgia-Setup-$ver.exe
+          sha256sum -c Nandus-Nostalgia-Setup-$ver.exe.sha256
+          echo "VER=$ver" >> $GITHUB_ENV
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd release
+          gh release view "v$VER" >/dev/null 2>&1 && gh release delete "v$VER" -y --cleanup-tag || true
+          extra=""; [ -f "Nandus-Nostalgia-App-$VER.zip" ] && extra="Nandus-Nostalgia-App-$VER.zip update.json"
+          for a in Nandus-Nostalgia-Mobile*.apk Nandus-Nostalgia-TV*.apk; do [ -f "$a" ] && extra="$extra $a"; done
+          gh release create "v$VER" "Nandus-Nostalgia-Setup-$VER.exe" "Nandus-Nostalgia-Setup-$VER.exe.sha256" $extra \
+            --target main --title "Nandu’s Nostalgia $VER" --latest --notes-file ../NOTES.md
