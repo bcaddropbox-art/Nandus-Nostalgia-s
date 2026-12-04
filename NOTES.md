@@ -1,9 +1,12 @@
-**Nandu’s Nostalgia 1.0.0 — Every Moment, Once More**
+**Nandu’s Nostalgia 1.0.1: important fix**
 
-The first release of Nandu’s private photo and video home, with three apps:
+1.0.0 was packaged without its Windows image engine. On Windows that meant blank previews, no people or documents found, about 90% CPU use, and stuttering videos and scrolling.
 
-- **Desktop (Windows):** `Nandus-Nostalgia-Setup-1.0.0.exe`. Date timeline, people, places, albums, documents, favourites, a locked album, duplicate clean-up and a 7-day Bin. Everything stays on the PC. It opens with an animated greeting every time, and on first start it asks where to keep its data (D:\Nandus Nostalgia Data is suggested).
-- **Phone (Android):** `Nandus-Nostalgia-Mobile-1.0.0.apk`. Pair it by scanning the QR code in the desktop app (Library → Phone & TV).
-- **TV (Android TV):** `Nandus-Nostalgia-TV-1.0.0.apk`. On the TV's Downloader app, type the PC address shown in the desktop app followed by `:47331/tv`.
+- The image engine is included again, so previews, people and documents work.
+- Photos that failed under 1.0.0 are checked again automatically, once.
+- If any part of the app ever fails to start, it now stops retrying and shows a clear message instead of using the CPU.
+- Every build is now checked automatically for all its Windows parts before it can be published.
 
-All three apps check this page for updates on their own. This app is completely separate from BView: its own data, its own pairing and its own updates.
+**Updating:** Nandu’s Nostalgia finds this update on its own. Because the engine changed, it downloads the full installer (about 355 MB) rather than a small update. You can also download `Nandus-Nostalgia-Setup-1.0.1.exe` below and run it over the old version; her photos, people names, albums and settings are kept.
+
+The phone and TV apps are unchanged (1.0.0) and are included here as well.
