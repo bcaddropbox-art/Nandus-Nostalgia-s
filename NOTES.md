@@ -1,4 +1,17 @@
-**Nandu’s Nostalgia 1.1.5**
+**Nandu’s Nostalgia 1.1.6 and TV app 1.2.0: Shuffle on the TV**
+
+- **Shuffle on the TV:** a Shuffle button on Photos, Videos, each person and album. Choose Photos, Videos or both, and **Only with** a second person. Photos stay 5 seconds; videos play in full.
+- **Remote buttons:**
+  - In a video, tap ◀ ▶ to skip 10 seconds. Press and hold for a bigger jump: 30 s, 2 min or 5 min, depending on the video's length.
+  - ▶ at the end of a video goes to the **next** item; ◀ at the start goes to the **previous** one.
+  - ▼ ▲ go to the next / previous item, in videos and during shuffle.
+  - **OK** pauses or plays, or skips the intro when **Skip intro** shows.
+  - **Back** stops.
+- **People dots** on the video's time bar, and **Skip intro**.
+- **Music:** the shuffle music chosen on the PC plays on the TV too. It fades down while a video plays.
+- **PC 1.1.6:** sends the music and the people moments to the TV. In full-screen videos, ▶ at the end goes to the next item and ◀ at the start goes to the previous one.
+
+**From 1.1.5**
 
 - **New:** in any video playing full screen, tap ← → to skip 10 seconds, or press and hold for a bigger jump (30 seconds for videos under 5 minutes, 2 minutes up to 30 minutes, 5 minutes for longer ones). Skip intro shows there too.
 
@@ -21,4 +34,4 @@
 - **⬇ Download for travel** (top bar on a person, album or folder) downloads everything at once. It shows the size first, and says whether you're on Wi-Fi or mobile data.
 - **Remove the phone copy:** one item from the viewer, a selection, or everything in a person or album. The original stays on the PC. Files deleted in the Gallery app are noticed by themselves.
 
-Includes everything from 1.1.3 and 1.1.4. The TV app (1.1.0) is unchanged. The PC app installs this as a quick update (about 1 MB).
+Includes everything from 1.1.3 and 1.1.4. The PC app installs this as a quick update (about 1 MB).
