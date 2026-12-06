@@ -1,4 +1,9 @@
-**Nandu’s Nostalgia 1.1.6 and TV app 1.2.0: Shuffle on the TV**
+**Nandu’s Nostalgia 1.1.7: fix**
+
+- The app no longer closes after the PC sleeps or wakes. Time asleep never counts as a stuck job, and background work waits while the PC sleeps and for 30 seconds after it wakes.
+- Sleep/wake and any unexpected close are now written to the log, and Windows crash details are kept in the data folder under "crashes".
+
+**From 1.1.6 and TV app 1.2.0: Shuffle on the TV**
 
 - **Shuffle on the TV:** a Shuffle button on Photos, Videos, each person and album. Choose Photos, Videos or both, and **Only with** a second person. Photos stay 5 seconds; videos play in full.
 - **Remote buttons:**
